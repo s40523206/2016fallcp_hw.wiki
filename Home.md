@@ -8,3 +8,14 @@
 口語  文字  2D  3D  理論分析  實體操作
 
 使用工具:電腦網路
+
+
+data3 = open("w6_group.txt").read()
+print =(data3)
+group = data3.splitlines()
+result_g = []
+for line in group:
+    sline = line.spilt( ",")
+    for m in sline:
+        result_g.append(m)
+    print(result_g)
