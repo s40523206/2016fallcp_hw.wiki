@@ -46,21 +46,13 @@ W6
 
 git clone 
 
-git beanch (分支)
-
-cd 名稱 (更換目錄)
-
-mkdir 名稱 (建立子目錄)
+git beanch 
 
 Y:\名稱 > git clone 連結網址
 
-EX. cd tmp -> git clone 連結網址 -> 2016fallcpb -> user -> yen.leo
+ cd tmp -> git clone 連結網址 -> 2016fallcpb -> user -> yen.leo
 
 W7
-
-() 函式、功能
-
-([]) (元素)
 
 for i in range (起始,上限,增量值)
 
@@ -68,11 +60,8 @@ range (圈定範圍)
 
 end="" (去除跳行)
 
-sep="" (去除空格)
-
 split(",") (切割)
 
-[:-1] (捨棄末項)
 
 W8
 
