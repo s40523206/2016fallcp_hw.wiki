@@ -92,5 +92,17 @@ if m not in result_g:
     print(m)    
 將m列出
 
+W9
+
+leo editor
+
+以程式方法管理資料
+
+有從屬關係的樹狀結構
+
+Web blog = Weblog ()
+
+
+
 
 
