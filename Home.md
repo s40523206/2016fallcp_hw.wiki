@@ -92,7 +92,7 @@ if m not in result_g:
     print(m)    
 將m列出
 
-W9
+W10
 
 leo editor
 
